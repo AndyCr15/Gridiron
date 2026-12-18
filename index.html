@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gridiron</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage">
+        <canvas id="field" aria-label="Football field"></canvas>
+      </div>
+      <aside id="side">
+        <header>
+          <h1>Gridiron</h1>
+          <p id="score"></p>
+          <p id="down"></p>
+          <p id="result" aria-live="polite"></p>
+        </header>
+        <div id="plays"></div>
+        <p id="blurb"></p>
+        <div id="actions">
+          <button id="snap" type="button">Snap</button>
+          <button id="new-game" type="button">New game</button>
+        </div>
+        <section id="box" aria-label="Box score"></section>
+        <p id="help">
+          On defense: 25 seconds to pick D Formation, D Play, Blitz (None / MLB / WLB / SLB / SS / Both OLB), and Cushion, then Ready.
+          After Ready, the offense snaps in about 4.5 seconds. Click a defender on the field to control them. On offense, call a play and snap as usual.
+        </p>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
